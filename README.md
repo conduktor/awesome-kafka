@@ -683,6 +683,7 @@ See also: [awesome-kafka-connect](https://github.com/conduktor/awesome-kafka-con
 - [Stephane Maarek's Kafka Courses](https://www.udemy.com/user/stephane-maarek/) - Popular Udemy courses covering Kafka fundamentals to advanced topics.
 - [Confluent Certified Developer](https://www.confluent.io/certification/) - Official Kafka certification exam.
 - [Kafka Simulator](https://monedula.dev/kafka-simulator/) - Free in-browser simulator with guided scenarios: change settings or kill brokers and step through how replication, ISR, consumer groups, and transactions react.
+- [AlgoSimplified Kafka Course](https://algosimplified.dev/courses/kafka-mastery/) - Free 10-lesson course run against a local cluster, with the real command output, from topics and consumer groups through lag and a production-oriented setup.
 
 ### Documentation & Tutorials
 - [Confluent Documentation](https://docs.confluent.io/) - Comprehensive guides for Confluent Platform and Cloud.

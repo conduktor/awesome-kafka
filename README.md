@@ -246,6 +246,7 @@ See also: [awesome-kafka-connect](https://github.com/conduktor/awesome-kafka-con
 - [klag](https://github.com/themoah/klag) - Modern successor to kafka-lag-exporter (Vert.x/Java 21) with Prometheus/Datadog/OTLP sinks, time-based lag, and a read-only MCP endpoint.
 - [klag-exporter](https://github.com/softwaremill/klag-exporter) - Independent Rust consumer-lag exporter (SoftwareMill) computing both offset and time lag, with Helm charts.
 - [Grafana Kafka Dashboards](https://grafana.com/grafana/dashboards/7589-kafka-exporter-overview/) - Curated Grafana dashboards for Kafka broker, topic, and consumer metrics.
+- [SolidPing](https://github.com/solidping/solidping) - Self-hosted uptime monitor whose Kafka check connects to the brokers, verifies a topic, and can produce a test message, with SASL and TLS support, alerting, and status pages.
 
 ### Cluster Management
 - [Strimzi](https://strimzi.io/) - Kubernetes operator for running Apache Kafka (CNCF Incubating).
